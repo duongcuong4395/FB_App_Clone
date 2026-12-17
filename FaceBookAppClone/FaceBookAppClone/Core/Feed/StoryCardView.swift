@@ -9,11 +9,11 @@ import SwiftUI
 
 struct StoryCardView: View {
     
-    @StateObject private var feedVM: FeedViewModel
+    @ObservedObject private var feedVM: FeedViewModel
     private var index: Int
     
     init(feedVM: FeedViewModel, index: Int) {
-        self._feedVM = StateObject(wrappedValue: feedVM)
+        self._feedVM = ObservedObject(wrappedValue: feedVM)
         self.index = index
     }
     

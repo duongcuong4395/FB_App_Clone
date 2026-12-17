@@ -11,10 +11,10 @@ struct ProfileView: View {
     @Environment(\.dismiss) private var dismiss
     private var facebookBlue: Color = Color(red: 26/255, green: 103/255, blue: 178/255)
     
-    @StateObject private var feedVM: FeedViewModel
+    @ObservedObject private var feedVM: FeedViewModel
     
     init(feedVM: FeedViewModel) {
-        self._feedVM = StateObject(wrappedValue: feedVM)
+        self._feedVM = ObservedObject(wrappedValue: feedVM)
     }
     
     var body: some View {
