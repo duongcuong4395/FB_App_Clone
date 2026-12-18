@@ -11,7 +11,7 @@ import PhotosUI
 struct ProfileHeaderView: View {
     private var width: CGFloat
     
-    @StateObject private var feedVM: FeedViewModel
+    @ObservedObject private var feedVM: FeedViewModel
     @State private var showProfileImageImagePicker: Bool = false
     @State private var showCoverImageImagePicker: Bool = false
     
@@ -19,7 +19,7 @@ struct ProfileHeaderView: View {
     init(width: CGFloat, feedVM: FeedViewModel) {
         self.width = width
         
-        self._feedVM = StateObject(wrappedValue: feedVM)
+        self._feedVM = ObservedObject(wrappedValue: feedVM)
     }
     
     var body: some View {

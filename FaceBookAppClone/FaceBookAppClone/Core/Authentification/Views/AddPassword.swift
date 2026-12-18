@@ -10,10 +10,10 @@ import SwiftUI
 struct AddPassword: View {
     @Environment(\.dismiss) private var dismiss
     
-    @StateObject private var registrationVM: RegistrationViewModel
+    @ObservedObject private var registrationVM: RegistrationViewModel
     
     init(registrationVM: RegistrationViewModel) {
-        self._registrationVM = StateObject(wrappedValue: registrationVM)
+        self._registrationVM = ObservedObject(wrappedValue: registrationVM)
     }
     
     var body: some View {

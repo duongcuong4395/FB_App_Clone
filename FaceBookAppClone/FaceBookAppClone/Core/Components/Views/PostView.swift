@@ -14,12 +14,12 @@ struct PostView: View {
     
     private var isVideo: Bool
     
-    @StateObject private var feedVM: FeedViewModel
+    @ObservedObject private var feedVM: FeedViewModel
     private var index: Int
     
     init(isVideo: Bool, feedVM: FeedViewModel, index: Int) {
         self.isVideo = isVideo
-        self._feedVM = StateObject(wrappedValue: feedVM)
+        self._feedVM = ObservedObject(wrappedValue: feedVM)
         self.index = index
     }
     

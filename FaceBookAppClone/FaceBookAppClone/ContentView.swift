@@ -16,7 +16,7 @@ struct ContentView: View {
         RootView(alignment: .bottom) {
             VStack {
                 Button("Toats") {
-                    Toast.shared.present(title: "Hello word"
+                    Toast.shared.present(title: "Hello world"
                                          , symbol: "globe"
                                          , isUserInteractionEnabled: false
                                          , timing: .long
