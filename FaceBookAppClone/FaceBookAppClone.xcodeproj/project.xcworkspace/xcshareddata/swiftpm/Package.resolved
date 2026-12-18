@@ -1,0 +1,33 @@
+{
+  "originHash" : "1be7b666eda4ff7b5c2771db700ae8498cf36eaddcd2a38de7d2e7f7593bce3b",
+  "pins" : [
+    {
+      "identity" : "alamofire",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Alamofire/Alamofire.git",
+      "state" : {
+        "revision" : "513364f870f6bfc468f9d2ff0a95caccc10044c5",
+        "version" : "5.10.2"
+      }
+    },
+    {
+      "identity" : "generative-ai-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google-gemini/generative-ai-swift",
+      "state" : {
+        "revision" : "44b8ce120425f9cf53ca756f3434ca2c2696f8bd",
+        "version" : "0.5.6"
+      }
+    },
+    {
+      "identity" : "mypackage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/duongcuong4395/MyPackage.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "fbcecab3744111dd6e5b7a5a8ef6fb5740c95a99"
+      }
+    }
+  ],
+  "version" : 3
+}
